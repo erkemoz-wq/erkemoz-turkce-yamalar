@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "guncellendi": "2026-11-24",
+ "guncellendi": "2026-11-29",
  "oyunlar": [
   {
    "id": "anno-117-pax-romana",
@@ -237,20 +237,20 @@
    "id": "permafrost-tr",
    "oyun": "permafrost",
    "tur": "yama",
-   "surum": "0.4",
-   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/permafrost-v0.4/Permafrost_TurkceYama_v0.4_erkemoz.zip",
-   "sha256": "553ae8f6a650f11023b777244fde5744ea8bcae23e0aa58e6305afac3e26175d",
-   "boyut": 611394,
+   "surum": "0.5",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/permafrost-v0.5/Permafrost_TurkceYama_v0.5_erkemoz.zip",
+   "sha256": "4f39816b594ad150919d5dcac06a2c5782aa224cceabf9078263c7275770295e",
+   "boyut": 615058,
    "kok": "Permafrost_TurkceYama_erkemoz",
    "hedef": "Permafrost/Content/Paks/~mods",
    "atla": [
     "KURULUM.txt"
    ],
    "dosyalar": {
-    "Permafrost/Content/Paks/~mods/erkemoz_TurkceYama_P.pak": "1e9b762011e75d430e57c50f32b50af8a4ac9cb9ed70be97275cfe9c51acd562"
+    "Permafrost/Content/Paks/~mods/erkemoz_TurkceYama_P.pak": "88c57a03f83388a10c7e4414ceb3b90884d878283b0e7453d3a224191c245ae5"
    },
    "uyumlu": [
-    "26704277"
+    "26977304"
    ],
    "kirilgan": true,
    "durum": "aktif",
