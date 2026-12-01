@@ -19,6 +19,7 @@
 | <img src="gorseller/anno117.png" width="40"> | **Anno 117: Pax Romana** (Ubisoft Connect, Steam) | v1.1 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/anno117-v1.1) |
 | <img src="gorseller/mistsurvival.png" width="40"> | **Mist Survival** (Steam) | v1.0 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/mistsurvival-v1.0) |
 | <img src="gorseller/permafrost.png" width="40"> | **Permafrost** (Steam, Erken Erişim) | v0.5 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/permafrost-v0.5) |
+| <img src="gorseller/teddyshaven.png" width="40"> | **Teddy's Haven** (Steam, Erken Erişim) | v1.0 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/teddyshaven-v1.0) |
 | <img src="gorseller/impossiblecreatures.png" width="40"> | **Impossible Creatures** (Steam) | v1.1 | [Kurulum](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/impossiblecreatures-v1.1) |
 | <img src="gorseller/farthestfrontier.png" width="40"> | **Farthest Frontier** (Steam) | v1.2 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/farthestfrontier-v1.2) |
 | <img src="gorseller/farthestfrontier-hile.png" width="40"> | **Farthest Frontier Hile Paneli** (Steam, mod, 8 dil) | v1.2 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/farthestfrontier-hile-v1.2) |
@@ -49,13 +50,14 @@ Windows **"Bilgisayarınız korundu"** (SmartScreen) derse **Ek bilgi → Yine d
 - **Enshrouded Save Editor:** Kayıtları oyun kapalıyken düzenle; program kaydetmeden önce yedek alır. Arayüz ve yetenek ağacı Türkçe, eşya adları şimdilik İngilizce. Orijinal program [Nicolas Ferreira](https://github.com/nicolasferreiraxn/Enshrouded-Save-Editor)'nındır (MIT lisansı).
 - **Mist Survival:** Ekranın 16:10 ise oyunda 16:9 bir çözünürlük (ör. 1920×1080) seç; arayüz tam sığar.
 - **Permafrost:** v0.2, 7 Kasım 2026 oyun güncellemesine uyumludur. Oyunun dil ayarını **English** bırak; metinler Türkçe görünür. v0.1'i kurulum dosyasıyla kurduysan önce Denetim Masası'ndan kaldır. Oyun Erken Erişim'de; güncellemelerle gelen yeni metinler yama güncellenene kadar İngilizce görünebilir.
+- **Teddy's Haven:** Dil seçmen gerekmez; oyun Türkçe açılır. Oyun Erken Erişim'de; bir güncellemeden sonra oyun açılmaz ya da çökerse `TeddysHaven\Content\Paks` klasöründe adında `erkemoz_TR_Arayuz` geçen üç dosyayı sil ve yeni sürümü bekle.
 
 ## Bilmen gerekenler
 
 - Yamalar ücretsizdir. İnternete bağlanmaz, bilgi toplamaz ya da göndermez.
 - Her sürüm notunda kurulum dosyasının SHA-256 parmak izi yazar.
 - Oyunlar ve adları yapımcılarına aittir. Bu yamalar resmî değildir; oyunların yapımcıları ya da yayıncılarıyla bağlantısı yoktur. Oyunu kendi kopyandan oynamalısın.
-- Bir hata ya da eksik çeviri görürsen yaz: [erkemoz@proton.me](mailto:erkemoz@proton.me)
+- Bir hata ya da eksik çeviri görürsen yaz: [info@erkemoz.app](mailto:info@erkemoz.app)
 
 ---
 
@@ -67,4 +69,4 @@ Free, unofficial Turkish translation patches. Download the installer (`.exe`) fr
 
 <p align="center">☕ İşine yaradıysa / If it helps you: <a href="https://buymeacoffee.com/erkemoz"><b>Bana bir kahve ısmarla · Buy me a coffee</b></a></p>
 
-<p align="center"><sub>© erkemoz · <a href="https://erkemoz.app">erkemoz.app</a> · <a href="mailto:erkemoz@proton.me">erkemoz@proton.me</a></sub></p>
+<p align="center"><sub>© erkemoz · <a href="https://erkemoz.app">erkemoz.app</a> · <a href="mailto:info@erkemoz.app">info@erkemoz.app</a></sub></p>

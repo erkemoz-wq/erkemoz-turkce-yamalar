@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "guncellendi": "2026-11-29",
+ "guncellendi": "2026-12-01",
  "oyunlar": [
   {
    "id": "anno-117-pax-romana",
@@ -64,6 +64,12 @@
    "ad": "Palworld",
    "steam": 1623730,
    "isaret": "Pal/Binaries/Win64/Palworld-Win64-Shipping.exe"
+  },
+  {
+   "id": "teddys-haven",
+   "ad": "Teddy's Haven",
+   "steam": 3615160,
+   "isaret": "TeddysHaven/Binaries/Win64/TeddysHaven-Win64-Shipping.exe"
   }
  ],
  "paketler": [
@@ -2122,6 +2128,44 @@
     "pt": "Instala o motor dentro do jogo (um mod Lua do UE4SS), o painel de trapaças e uma tabela do Cheat Engine, além do UE4SS para Palworld. Clique em \"Abrir\" para iniciar o painel, entre em um mundo e pressione F8. Use só no modo solo ou no seu próprio mundo. Desligue \"Raio do acampamento base\" no jogo antes de desinstalar: depois as bases voltam ao tamanho normal. Não use junto com o UE4SS da Oficina Steam.",
     "it": "Installa il motore nel gioco (una mod Lua per UE4SS), il pannello trucchi e una tabella di Cheat Engine, più UE4SS per Palworld. Clicca \"Apri\" per avviare il pannello, entra in un mondo e premi F8. Usalo solo in giocatore singolo o nel tuo mondo. Disattiva \"Raggio del campo base\" nel gioco prima di disinstallare: dopo, le basi tornano alla dimensione normale. Non usarlo insieme all'UE4SS del Workshop di Steam.",
     "ru": "Устанавливает движок внутри игры (Lua-мод для UE4SS), чит-панель и таблицу Cheat Engine, а также UE4SS в сборке для Palworld. Нажмите «Открыть», чтобы запустить панель, войдите в мир и нажмите F8. Только для одиночной игры или своего мира. Перед удалением выключите в игре «Радиус базы»: после этого базы вернутся к обычному размеру. Не используйте вместе с UE4SS из Мастерской Steam."
+   }
+  },
+  {
+   "id": "teddys-haven-tr",
+   "oyun": "teddys-haven",
+   "tur": "yama",
+   "surum": "1.0",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/teddyshaven-v1.0/TeddysHaven_TurkceYama_v1.0_erkemoz.zip",
+   "sha256": "8991847d5cd897c3b2991285c4ae2008140470685ae1be121e0233fbb0973287",
+   "boyut": 668923,
+   "kok": "TeddysHaven_TurkceYama_erkemoz",
+   "hedef": "TeddysHaven/Content/Paks",
+   "atla": [
+    "KURULUM.txt"
+   ],
+   "dosyalar": {
+    "TeddysHaven/Content/Paks/erkemoz_TR_Arayuz_P.pak": "30db0ed4d9e7e2f85644b0956d098203c2f783d65d51484ca97213859cd76b84",
+    "TeddysHaven/Content/Paks/erkemoz_TR_Arayuz_P.ucas": "0c220efc1d694dfa9ae4bc4069ea21660cdd7856ec15640feb141eb51236cc59",
+    "TeddysHaven/Content/Paks/erkemoz_TR_Arayuz_P.utoc": "639660a1bddb70ab40cdf5d9729b26c6bd6803d686e4bb204a01e2dedd1b911e",
+    "TeddysHaven/Content/Paks/erkemoz_TR_P.pak": "444eea47ed3aea19dc1e165364ba69db2aa46a5d995832452b25d994a2a960da",
+    "TeddysHaven/Content/Paks/erkemoz_TR_P.ucas": "c3bb91c169110f2ba8d935d6cc233100e4cce2950d2b2a695950e9ba3be2de57",
+    "TeddysHaven/Content/Paks/erkemoz_TR_P.utoc": "40cfd2453e6ec28b861040488ff1391a73140e285a467e67b32bf68ce80144b4"
+   },
+   "uyumlu": [
+    "26672784"
+   ],
+   "kirilgan": true,
+   "durum": "aktif",
+   "sayfa": "https://erkemoz.app/turkce-yamalar/teddys-haven/",
+   "not": {
+    "tr": "Dil seçmen gerekmez; oyun Türkçe açılır. Oyun Erken Erişim'de; güncellemelerden sonra yamanın yeni sürümü gerekebilir.",
+    "en": "No language setting needed; the game opens in Turkish. The game is in Early Access; updates may require a new version of the patch.",
+    "de": "Keine Spracheinstellung nötig; das Spiel startet auf Türkisch. Das Spiel ist im Early Access; nach Updates kann eine neue Version des Patches nötig sein.",
+    "fr": "Aucune langue à choisir ; le jeu s'ouvre en turc. Le jeu est en accès anticipé ; une nouvelle version du patch peut être nécessaire après une mise à jour.",
+    "es": "No hace falta elegir idioma; el juego se abre en turco. El juego está en acceso anticipado; tras una actualización puede hacer falta una nueva versión del parche.",
+    "pt": "Não é preciso escolher o idioma; o jogo abre em turco. O jogo está em acesso antecipado; após atualizações pode ser necessária uma nova versão do patch.",
+    "it": "Non serve scegliere la lingua; il gioco si apre in turco. Il gioco è in accesso anticipato; dopo un aggiornamento può servire una nuova versione della patch.",
+    "ru": "Выбирать язык не нужно: игра открывается на турецком. Игра в раннем доступе; после обновлений может понадобиться новая версия патча."
    }
   }
  ],
