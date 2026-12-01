@@ -2136,10 +2136,10 @@
    "id": "teddys-haven-tr",
    "oyun": "teddys-haven",
    "tur": "yama",
-   "surum": "1.0",
-   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/teddyshaven-v1.0/TeddysHaven_TurkceYama_v1.0_erkemoz.zip",
-   "sha256": "8991847d5cd897c3b2991285c4ae2008140470685ae1be121e0233fbb0973287",
-   "boyut": 668923,
+   "surum": "1.0.1",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/teddyshaven-v1.0.1/TeddysHaven_TurkceYama_v1.0.1_erkemoz.zip",
+   "sha256": "c6f914ce64a601ebf4ddc96ea3c41902169ce1afb42501f173bf6dc2d188a831",
+   "boyut": 669410,
    "kok": "TeddysHaven_TurkceYama_erkemoz",
    "hedef": "TeddysHaven/Content/Paks",
    "atla": [
@@ -2147,9 +2147,9 @@
    ],
    "dosyalar": {
     "TeddysHaven/Content/Paks/erkemoz_TR_Arayuz_P.pak": "30db0ed4d9e7e2f85644b0956d098203c2f783d65d51484ca97213859cd76b84",
-    "TeddysHaven/Content/Paks/erkemoz_TR_Arayuz_P.ucas": "0c220efc1d694dfa9ae4bc4069ea21660cdd7856ec15640feb141eb51236cc59",
-    "TeddysHaven/Content/Paks/erkemoz_TR_Arayuz_P.utoc": "639660a1bddb70ab40cdf5d9729b26c6bd6803d686e4bb204a01e2dedd1b911e",
-    "TeddysHaven/Content/Paks/erkemoz_TR_P.pak": "444eea47ed3aea19dc1e165364ba69db2aa46a5d995832452b25d994a2a960da",
+    "TeddysHaven/Content/Paks/erkemoz_TR_Arayuz_P.ucas": "78f545b370f09ce89de36502c311460511f907ec39a6a49897cfa0148f79ebb5",
+    "TeddysHaven/Content/Paks/erkemoz_TR_Arayuz_P.utoc": "6feddd039e3d6fe4b70f00ef09b1cace53876624696c216a4b80f73d493ea42e",
+    "TeddysHaven/Content/Paks/erkemoz_TR_P.pak": "814a2b8ac8cbfdca8d3b411fabbabfeb0516f48e4e8a056cbb992554f5446991",
     "TeddysHaven/Content/Paks/erkemoz_TR_P.ucas": "c3bb91c169110f2ba8d935d6cc233100e4cce2950d2b2a695950e9ba3be2de57",
     "TeddysHaven/Content/Paks/erkemoz_TR_P.utoc": "40cfd2453e6ec28b861040488ff1391a73140e285a467e67b32bf68ce80144b4"
    },
