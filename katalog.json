@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "guncellendi": "2026-12-01",
+ "guncellendi": "2026-12-03",
  "oyunlar": [
   {
    "id": "anno-117-pax-romana",
@@ -70,6 +70,12 @@
    "ad": "Teddy's Haven",
    "steam": 3615160,
    "isaret": "TeddysHaven/Binaries/Win64/TeddysHaven-Win64-Shipping.exe"
+  },
+  {
+   "id": "windrose",
+   "ad": "Windrose",
+   "steam": 3041230,
+   "isaret": "R5/Binaries/Win64/Windrose-Win64-Shipping.exe"
   }
  ],
  "paketler": [
@@ -2168,6 +2174,93 @@
     "pt": "Não é preciso escolher o idioma; o jogo abre em turco. O jogo está em acesso antecipado; após atualizações pode ser necessária uma nova versão do patch.",
     "it": "Non serve scegliere la lingua; il gioco si apre in turco. Il gioco è in accesso anticipato; dopo un aggiornamento può servire una nuova versione della patch.",
     "ru": "Выбирать язык не нужно: игра открывается на турецком. Игра в раннем доступе; после обновлений может понадобиться новая версия патча."
+   }
+  },
+  {
+   "id": "windrose-hile",
+   "oyun": "windrose",
+   "tur": "hile",
+   "surum": "1.1",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/windrose-hile-v1.1/Windrose_HilePaneli_v1.1_erkemoz.zip",
+   "sha256": "91b1ae0e47e71708ea0e8e8c24a0db2aadb54620837df04b05735fdc5a1ae056",
+   "boyut": 9078996,
+   "kok": "",
+   "hedef": "",
+   "atla": [
+    "KURULUM.txt",
+    "Okubeni_tr.txt",
+    "Okubeni_en.txt",
+    "Okubeni_de.txt",
+    "Okubeni_fr.txt",
+    "Okubeni_es.txt",
+    "Okubeni_pt.txt",
+    "Okubeni_it.txt",
+    "Okubeni_ru.txt"
+   ],
+   "dosyalar": {
+    "R5/Binaries/Win64/dwmapi.dll": "21fafb3e49958e2b16721d57d5c1af3efcaaae6d91a430bb6124a67e80f5fb42",
+    "R5/Binaries/Win64/ue4ss/LICENSE": "99e1d8f8b7cb68e8b2313380ae3b0c8115e39dfbc443fcf21fd67ab74ce1d57e",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/CheatEngine/Windrose_HilePaneli_de.CT": "6de784ac5cdd2627d96aa60cea289decefe86a3f09791ac40fb68302a0ffd9af",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/CheatEngine/Windrose_HilePaneli_en.CT": "a614d88337fdc4d416f497953078a104c0bea7b0308cbc5d2261f60b8527b3df",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/CheatEngine/Windrose_HilePaneli_es.CT": "bc831f87e7ff07e311c223cdf675a37069b1f7d6a30edda1d000ef83f837afd1",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/CheatEngine/Windrose_HilePaneli_fr.CT": "ab3e8afca885862436287dd21337d3d44925e0239006b39c9007c771b5440a63",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/CheatEngine/Windrose_HilePaneli_it.CT": "6eec4109c3b450ce69d8cc97391985303f278dc42a2375021b01726b8f253103",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/CheatEngine/Windrose_HilePaneli_pt.CT": "7f1fa094ee1ccfdbcfab2d4f27dcb4c92f019f6b06be9f1196aac755c5e7658c",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/CheatEngine/Windrose_HilePaneli_ru.CT": "c7581efca414176b7a47abd2b9a5884aefc74193eaff49cd6f63b562c9c37127",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/CheatEngine/Windrose_HilePaneli_tr.CT": "81670dfa44ade65a686b7920a9c7b8a0b848932d4e302a0c23f61c2a7a024ca7",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/LISANSLAR.txt": "0b23d7c34a27153fbcff76651a1b7c2be780b07c3dfeeec36021adee25fbaa41",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/ayar.lua": "25dd6b7408528dc3105c4e78f149b2b80bb44a5f42ad924eb6de590da9a762d8",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/bildirim.lua": "708deffc10dac0fd660748a51d7ef583ea58ad5ff18438d8f7333110c22064f6",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/disa_aktar.lua": "e279102f9380e059f1822c40d346d724545048f0cf0ea87675ea9b19b5aea5f8",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/gunluk.lua": "3df430e984a297a002a24e80ddae118c1696a71ccc6664d75aa71d38231760ea",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/hile/dunya.lua": "2e430555f387d4f88ddeb0374be7202480d2c50ae4de724da87a4913712f1ef7",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/hile/hareket.lua": "d475b9cb512cd3d7c787021c627503c660ea09873a233f74f953d3567941b66e",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/hile/oyuncu.lua": "71c91b892f8cf1ef01d946866cbf0bb569d5c6205148ee2a0a95d9e96405a137",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/hileler.lua": "1d1b23404b5996c265038e5bc70edf324e52c057edbf97ea3db38491ce8d985e",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/kisayol.lua": "2edfc60d2a69a4a1b85910a707ea2d8137b204d6370fd1087afa5b191fbd4a8e",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/kopru.lua": "b8f394db7cc96657103cfd7844f3d724bebe3b417149491f006e7827cc8b3c13",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/main.lua": "fc1acf41c150d1322acc25e848ceaf1570a0f39d5d5ed0d9cf166ec03324e3f2",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/Scripts/oyun.lua": "cc2e5943e391243a7f6629389781c247259f8b2f13752c0857cc6615608cd5fd",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/enabled.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/panel/ErkemozWindroseHilePaneli.exe": "e6cf68f783d7411b3c497f5a2dfe70a07b013450b6d73d25335919b9da969f8b",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/panel/ErkemozWindroseHilePaneli.exe.config": "051099983b896673909e01a1f631b6652abb88da95c9f06f3efef4be033091fa",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/BENIOKU.txt": "1a12065d72e98235c72d68a0d67078ba5b556b7024a884e0a75389c4e8039cea",
+    "R5/Binaries/Win64/ue4ss/UE4SS-settings.ini": "3a86153a780686ef3903da14944d8c65788046383d26433a25fd82795fbfe67f",
+    "R5/Binaries/Win64/ue4ss/UE4SS.dll": "3843d81a8280096b0de3c750eebf15507e374c250dc551cbf07e7be7acc1e2ba",
+    "R5/Binaries/Win64/ue4ss/UE4SS_SDK_Backends/UE4SS.json": "6b8c1725ff59a318b812d5952f63107778b4ceb22b882b297a3666ee9e06c8ff"
+   },
+   "calistir": "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/panel/ErkemozWindroseHilePaneli.exe",
+   "artiklar": [
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/istek.txt",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/istek.tmp",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/yanit.txt",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/durum.txt",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/durum.txt.tmp",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/ayarlar.txt",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/ayarlar.txt.tmp",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/motor.log",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/hileler.tsv",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/hileler.tsv.tmp",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/esyalar.tsv",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/esyalar.tsv.tmp",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/dokular.tsv",
+    "R5/Binaries/Win64/ue4ss/Mods/ErkemozWindroseHile/veri/dokular.tsv.tmp",
+    "R5/Content/Paks/~mods/ErkemozHile_Tarif_P.pak"
+   ],
+   "uyumlu": [
+    "24803703"
+   ],
+   "kirilgan": true,
+   "sayfa": "https://erkemoz.app/turkce-yamalar/windrose-hile-paneli/",
+   "not": {
+    "tr": "Oyunun içinde çalışan motor (UE4SS Lua modu), hile paneli ve Cheat Engine tablosu birlikte kurulur; Windrose'a uygun UE4SS de gelir. \"Aç\" ile paneli başlat, oyuna gir ve Insert'e bas. Yalnız tek oyunculu oyunda kullan. \"Her şey 1 odun\" panelin açılış ekranında, oyunu başlatmadan önce açılıp kapanır; diğer hileler ona bağlı değil.",
+    "en": "Installs the in-game engine (a UE4SS Lua mod), the cheat panel and a Cheat Engine table, plus the Windrose build of UE4SS. Click \"Open\" to start the panel, enter the game and press Insert. Use it only in single-player. \"Everything for 1 wood\" is switched on or off on the panel's start screen before you launch; the other cheats don't depend on it.",
+    "de": "Installiert die Engine im Spiel (ein UE4SS-Lua-Mod), das Cheat-Panel und eine Cheat-Engine-Tabelle, dazu UE4SS in der Windrose-Version. Starte das Panel mit „Öffnen“, geh ins Spiel und drück Einfg. Nur im Einzelspieler verwenden. „Alles für 1 Holz“ schaltest du im Startbildschirm des Panels vor dem Spielstart ein oder aus; die anderen Cheats hängen nicht davon ab.",
+    "fr": "Installe le moteur en jeu (un mod Lua UE4SS), le panneau de triche et une table Cheat Engine, ainsi qu'UE4SS en version Windrose. Clique sur « Ouvrir » pour lancer le panneau, entre dans le jeu et appuie sur Inser. Uniquement en solo. « Tout pour 1 bois » s'active ou se désactive sur l'écran de démarrage du panneau, avant de lancer le jeu ; les autres triches n'en dépendent pas.",
+    "es": "Instala el motor dentro del juego (un mod Lua de UE4SS), el panel de trucos y una tabla de Cheat Engine, además de UE4SS para Windrose. Pulsa «Abrir» para iniciar el panel, entra en la partida y pulsa Insert. Úsalo solo en un jugador. «Todo por 1 de madera» se activa o desactiva en la pantalla de inicio del panel, antes de iniciar el juego; los demás trucos no dependen de esto.",
+    "pt": "Instala o motor dentro do jogo (um mod Lua do UE4SS), o painel de trapaças e uma tabela do Cheat Engine, além do UE4SS para Windrose. Clique em \"Abrir\" para iniciar o painel, entre no jogo e pressione Insert. Use só no modo solo. \"Tudo por 1 madeira\" liga e desliga na tela inicial do painel, antes de abrir o jogo; os outros cheats não dependem disso.",
+    "it": "Installa il motore nel gioco (una mod Lua per UE4SS), il pannello trucchi e una tabella di Cheat Engine, più UE4SS per Windrose. Clicca \"Apri\" per avviare il pannello, entra in partita e premi Ins. Usalo solo in giocatore singolo. \"Tutto per 1 legno\" si attiva o si spegne nella schermata iniziale del pannello, prima di avviare il gioco; gli altri trucchi non ne dipendono.",
+    "ru": "Устанавливает движок внутри игры (Lua-мод для UE4SS), чит-панель и таблицу Cheat Engine, а также UE4SS в сборке для Windrose. Нажми «Открыть», чтобы запустить панель, зайди в игру и нажми Insert. Только для одиночной игры. «Всё за 1 дерево» включается и выключается на стартовом экране панели до запуска игры; остальные читы от этого не зависят."
    }
   }
  ],
