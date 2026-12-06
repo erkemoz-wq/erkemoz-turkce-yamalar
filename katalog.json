@@ -2275,11 +2275,11 @@
    "id": "backpack-battles-tr",
    "oyun": "backpack-battles",
    "tur": "yama",
-   "surum": "1.0",
+   "surum": "1.1",
    "yontem": "exe",
-   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/backpackbattles-v1.0/BackpackBattles_TurkceYama_v1.0_erkemoz.exe",
-   "sha256": "949830dda57317eed1deb826bc1a049bb67ebc7ec5f7af9408633d829ee748f5",
-   "boyut": 276038,
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/backpackbattles-v1.1/BackpackBattles_TurkceYama_v1.1_erkemoz.exe",
+   "sha256": "09290407b1ef3f8c09553f33485ab5ecaf4b91fd2c55fe267f9af6e2bf264d0f",
+   "boyut": 276594,
    "isaret": [
     "BackpackBattles_TR_Kaldir.exe"
    ],
