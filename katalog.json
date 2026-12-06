@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "guncellendi": "2026-12-03",
+ "guncellendi": "2026-12-06",
  "oyunlar": [
   {
    "id": "anno-117-pax-romana",
@@ -366,7 +366,8 @@
     "BepInEx/plugins/IfzHilePaneli.dll": "156b38c94163f2d44c55b29527fcb5582c65de540c96956ee1d8308cfcaa3452"
    },
    "uyumlu": [
-    "26831707"
+    "26831707",
+    "27090758"
    ],
    "kirilgan": false,
    "sayfa": "https://erkemoz.app/turkce-yamalar/infection-free-zone-hile-paneli/",
