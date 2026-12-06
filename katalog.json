@@ -2291,14 +2291,14 @@
    "durum": "aktif",
    "sayfa": "https://erkemoz.app/turkce-yamalar/backpack-battles/",
    "not": {
-    "tr": "Kurulumu çalıştır; oyun Türkçe açılır. Oyun güncellenince ya da menüden başka dil seçilince masaüstündeki “Backpack Battles Türkçe Yap” kısayoluna bas.",
-    "en": "Run the installer; the game opens in Turkish. After a game update, or if you pick another language in the menu, run the “Backpack Battles Türkçe Yap” shortcut on your desktop.",
-    "de": "Starte den Installer; das Spiel öffnet sich auf Türkisch. Nach einem Spielupdate oder wenn du im Menü eine andere Sprache wählst, starte die Desktop-Verknüpfung “Backpack Battles Türkçe Yap”.",
-    "fr": "Lancez l'installateur ; le jeu s'ouvre en turc. Après une mise à jour, ou si vous choisissez une autre langue dans le menu, lancez le raccourci “Backpack Battles Türkçe Yap” du bureau.",
-    "es": "Ejecuta el instalador; el juego se abre en turco. Tras una actualización, o si eliges otro idioma en el menú, abre el acceso directo “Backpack Battles Türkçe Yap” del escritorio.",
-    "pt": "Execute o instalador; o jogo abre em turco. Depois de uma atualização, ou se escolher outro idioma no menu, abra o atalho “Backpack Battles Türkçe Yap” da área de trabalho.",
-    "it": "Avvia l'installer; il gioco si apre in turco. Dopo un aggiornamento, o se scegli un'altra lingua nel menu, avvia il collegamento “Backpack Battles Türkçe Yap” sul desktop.",
-    "ru": "Запустите установщик — игра откроется на турецком. После обновления игры или выбора другого языка в меню запустите ярлык “Backpack Battles Türkçe Yap” на рабочем столе."
+    "tr": "Kurulumu çalıştır; oyun Türkçe açılır. Oyunun dil listesinde Türkçe “Dansk” adıyla görünür. Steam güncellemesinden sonra masaüstündeki “Backpack Battles Türkçe Yap” kısayoluna bas.",
+    "en": "Run the installer; the game opens in Turkish. In the game's language list Turkish appears as “Dansk”. After a Steam update, run the “Backpack Battles Türkçe Yap” shortcut on your desktop.",
+    "de": "Starte den Installer; das Spiel öffnet sich auf Türkisch. In der Sprachliste des Spiels heißt Türkisch “Dansk”. Nach einem Steam-Update starte die Desktop-Verknüpfung “Backpack Battles Türkçe Yap”.",
+    "fr": "Lancez l'installateur ; le jeu s'ouvre en turc. Dans la liste des langues du jeu, le turc apparaît sous le nom “Dansk”. Après une mise à jour Steam, lancez le raccourci “Backpack Battles Türkçe Yap” du bureau.",
+    "es": "Ejecuta el instalador; el juego se abre en turco. En la lista de idiomas del juego el turco aparece como “Dansk”. Tras una actualización de Steam, abre el acceso directo “Backpack Battles Türkçe Yap” del escritorio.",
+    "pt": "Execute o instalador; o jogo abre em turco. Na lista de idiomas do jogo, o turco aparece como “Dansk”. Depois de uma atualização da Steam, abra o atalho “Backpack Battles Türkçe Yap” da área de trabalho.",
+    "it": "Avvia l'installer; il gioco si apre in turco. Nell'elenco delle lingue del gioco il turco compare come “Dansk”. Dopo un aggiornamento di Steam, avvia il collegamento “Backpack Battles Türkçe Yap” sul desktop.",
+    "ru": "Запустите установщик — игра откроется на турецком. В списке языков игры турецкий называется “Dansk”. После обновления в Steam запустите ярлык “Backpack Battles Türkçe Yap” на рабочем столе."
    }
   }
  ],
