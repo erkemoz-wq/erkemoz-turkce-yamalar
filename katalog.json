@@ -76,6 +76,12 @@
    "ad": "Windrose",
    "steam": 3041230,
    "isaret": "R5/Binaries/Win64/Windrose-Win64-Shipping.exe"
+  },
+  {
+   "id": "backpack-battles",
+   "ad": "Backpack Battles",
+   "steam": 2427700,
+   "isaret": "BackpackBattles.exe"
   }
  ],
  "paketler": [
@@ -2263,6 +2269,36 @@
     "pt": "Instala o motor dentro do jogo (um mod Lua do UE4SS), o painel de trapaças e uma tabela do Cheat Engine, além do UE4SS para Windrose. Clique em \"Abrir\" para iniciar o painel, entre no jogo e pressione Insert. Use só no modo solo. \"Tudo por 1 madeira\" liga e desliga na tela inicial do painel, antes de abrir o jogo; os outros cheats não dependem disso.",
     "it": "Installa il motore nel gioco (una mod Lua per UE4SS), il pannello trucchi e una tabella di Cheat Engine, più UE4SS per Windrose. Clicca \"Apri\" per avviare il pannello, entra in partita e premi Ins. Usalo solo in giocatore singolo. \"Tutto per 1 legno\" si attiva o si spegne nella schermata iniziale del pannello, prima di avviare il gioco; gli altri trucchi non ne dipendono.",
     "ru": "Устанавливает движок внутри игры (Lua-мод для UE4SS), чит-панель и таблицу Cheat Engine, а также UE4SS в сборке для Windrose. Нажми «Открыть», чтобы запустить панель, зайди в игру и нажми Insert. Только для одиночной игры. «Всё за 1 дерево» включается и выключается на стартовом экране панели до запуска игры; остальные читы от этого не зависят."
+   }
+  },
+  {
+   "id": "backpack-battles-tr",
+   "oyun": "backpack-battles",
+   "tur": "yama",
+   "surum": "1.0",
+   "yontem": "exe",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/backpackbattles-v1.0/BackpackBattles_TurkceYama_v1.0_erkemoz.exe",
+   "sha256": "949830dda57317eed1deb826bc1a049bb67ebc7ec5f7af9408633d829ee748f5",
+   "boyut": 276038,
+   "isaret": [
+    "BackpackBattles_TR_Kaldir.exe"
+   ],
+   "kaldirici": "BackpackBattles_TR_Kaldir.exe",
+   "uyumlu": [
+    "26640819"
+   ],
+   "kirilgan": false,
+   "durum": "aktif",
+   "sayfa": "https://erkemoz.app/turkce-yamalar/backpack-battles/",
+   "not": {
+    "tr": "Kurulumu çalıştır; oyun Türkçe açılır. Oyun güncellenince ya da menüden başka dil seçilince masaüstündeki “Backpack Battles Türkçe Yap” kısayoluna bas.",
+    "en": "Run the installer; the game opens in Turkish. After a game update, or if you pick another language in the menu, run the “Backpack Battles Türkçe Yap” shortcut on your desktop.",
+    "de": "Starte den Installer; das Spiel öffnet sich auf Türkisch. Nach einem Spielupdate oder wenn du im Menü eine andere Sprache wählst, starte die Desktop-Verknüpfung “Backpack Battles Türkçe Yap”.",
+    "fr": "Lancez l'installateur ; le jeu s'ouvre en turc. Après une mise à jour, ou si vous choisissez une autre langue dans le menu, lancez le raccourci “Backpack Battles Türkçe Yap” du bureau.",
+    "es": "Ejecuta el instalador; el juego se abre en turco. Tras una actualización, o si eliges otro idioma en el menú, abre el acceso directo “Backpack Battles Türkçe Yap” del escritorio.",
+    "pt": "Execute o instalador; o jogo abre em turco. Depois de uma atualização, ou se escolher outro idioma no menu, abra o atalho “Backpack Battles Türkçe Yap” da área de trabalho.",
+    "it": "Avvia l'installer; il gioco si apre in turco. Dopo un aggiornamento, o se scegli un'altra lingua nel menu, avvia il collegamento “Backpack Battles Türkçe Yap” sul desktop.",
+    "ru": "Запустите установщик — игра откроется на турецком. После обновления игры или выбора другого языка в меню запустите ярлык “Backpack Battles Türkçe Yap” на рабочем столе."
    }
   }
  ],
