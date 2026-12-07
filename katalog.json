@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "guncellendi": "2026-12-06",
+ "guncellendi": "2026-12-07",
  "oyunlar": [
   {
    "id": "anno-117-pax-romana",
@@ -82,6 +82,12 @@
    "ad": "Backpack Battles",
    "steam": 2427700,
    "isaret": "BackpackBattles.exe"
+  },
+  {
+   "id": "thronebreaker",
+   "ad": "Thronebreaker: The Witcher Tales",
+   "steam": 973760,
+   "isaret": "Thronebreaker.exe"
   }
  ],
  "paketler": [
@@ -2299,6 +2305,36 @@
     "pt": "Execute o instalador; o jogo abre em turco. Na lista de idiomas do jogo, o turco aparece como “Dansk”. Depois de uma atualização da Steam, abra o atalho “Backpack Battles Türkçe Yap” da área de trabalho.",
     "it": "Avvia l'installer; il gioco si apre in turco. Nell'elenco delle lingue del gioco il turco compare come “Dansk”. Dopo un aggiornamento di Steam, avvia il collegamento “Backpack Battles Türkçe Yap” sul desktop.",
     "ru": "Запустите установщик — игра откроется на турецком. В списке языков игры турецкий называется “Dansk”. После обновления в Steam запустите ярлык “Backpack Battles Türkçe Yap” на рабочем столе."
+   }
+  },
+  {
+   "id": "thronebreaker-tr",
+   "oyun": "thronebreaker",
+   "tur": "yama",
+   "surum": "1.1",
+   "yontem": "exe",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/thronebreaker-v1.1/Thronebreaker_TurkceYama_v1.1_erkemoz.exe",
+   "sha256": "4f14f4a29abf094f57e5f322450358b571d8849fc0449864b1b2f5236969d73e",
+   "boyut": 3077625,
+   "isaret": [
+    "Thronebreaker_TR_Kaldir.exe"
+   ],
+   "kaldirici": "Thronebreaker_TR_Kaldir.exe",
+   "uyumlu": [
+    "23283572"
+   ],
+   "kirilgan": false,
+   "durum": "aktif",
+   "sayfa": "https://erkemoz.app/turkce-yamalar/thronebreaker-the-witcher-tales/",
+   "not": {
+    "tr": "Kurulumu çalıştır; oyunun bütün metinleri Türkçe olur. Seçenekler > Metin Dili'nde “Türkçe” seçili olmalı. Seslendirme İngilizce kalır.",
+    "en": "Run the installer; all of the game's text turns Turkish. Options > Text Language should be set to “Türkçe”. Voice-over stays in English.",
+    "de": "Starte den Installer; alle Texte des Spiels werden türkisch. Unter Optionen > Textsprache muss „Türkçe“ gewählt sein. Die Sprachausgabe bleibt englisch.",
+    "fr": "Lancez l'installateur ; tous les textes du jeu passent en turc. Dans Options > Langue des textes, « Türkçe » doit être choisi. Les voix restent en anglais.",
+    "es": "Ejecuta el instalador; todos los textos del juego pasan al turco. En Opciones > Idioma del texto debe estar elegido «Türkçe». Las voces siguen en inglés.",
+    "pt": "Execute o instalador; todos os textos do jogo ficam em turco. Em Opções > Idioma do texto, “Türkçe” deve estar selecionado. As vozes continuam em inglês.",
+    "it": "Avvia l'installer; tutti i testi del gioco diventano turchi. In Opzioni > Lingua dei testi dev'essere scelto “Türkçe”. Il doppiaggio resta in inglese.",
+    "ru": "Запустите установщик — все тексты игры станут турецкими. В разделе «Настройки > Язык текста» должен быть выбран «Türkçe». Озвучка остаётся английской."
    }
   }
  ],
