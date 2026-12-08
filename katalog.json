@@ -2336,6 +2336,36 @@
     "it": "Avvia l'installer; tutti i testi del gioco diventano turchi. In Opzioni > Lingua dei testi dev'essere scelto “Türkçe”. Il doppiaggio resta in inglese.",
     "ru": "Запустите установщик — все тексты игры станут турецкими. В разделе «Настройки > Язык текста» должен быть выбран «Türkçe». Озвучка остаётся английской."
    }
+  },
+  {
+   "id": "thronebreaker-hile",
+   "oyun": "thronebreaker",
+   "tur": "hile",
+   "surum": "1.0",
+   "yontem": "exe",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/thronebreaker-hile-v1.0/Thronebreaker_HilePaneli_v1.0_erkemoz.exe",
+   "sha256": "88ddc0b93a61a2514d074735f2cda274e5655a3fe414774596cdad1d0f09687f",
+   "boyut": 26874064,
+   "isaret": [
+    "Thronebreaker_Hile_Kaldir.exe"
+   ],
+   "kaldirici": "Thronebreaker_Hile_Kaldir.exe",
+   "uyumlu": [
+    "23283572"
+   ],
+   "kirilgan": true,
+   "durum": "aktif",
+   "sayfa": "https://erkemoz.app/turkce-yamalar/thronebreaker-the-witcher-tales-hile-paneli/",
+   "not": {
+    "tr": "Oyunun içinde F8 ile açılan, oyunun kendi ahşap çerçevesi ve parşömeniyle görünen hile paneli: altın, odun ve asker, bedava harcama, moral, tek tıkla kamp yükseltmeleri, bütün kartlar, sınırsız ordu, savaşta güç ve anında zafer. 8 dilde.",
+    "en": "An in-game cheat panel that opens with F8 and wears the game's own wooden frame and parchment: gold, wood and recruits, free spending, morale, one-click camp upgrades, every card, no army limit, battle power and instant victory. In 8 languages.",
+    "de": "Ein Cheat-Menü im Spiel, das sich mit F8 öffnet und im Holzrahmen und auf dem Pergament des Spiels erscheint: Gold, Holz und Rekruten, kostenlose Ausgaben, Moral, Lager-Ausbauten per Klick, alle Karten, kein Armeelimit, Kampfstärke und sofortiger Sieg. In 8 Sprachen.",
+    "fr": "Un menu de triche en jeu qui s'ouvre avec F8, dans le cadre en bois et sur le parchemin du jeu : or, bois et recrues, dépenses gratuites, moral, améliorations du camp en un clic, toutes les cartes, aucune limite d'armée, puissance au combat et victoire immédiate. En 8 langues.",
+    "es": "Un panel de trucos dentro del juego que se abre con F8 y usa el marco de madera y el pergamino del propio juego: oro, madera y reclutas, gastos gratis, moral, mejoras del campamento con un clic, todas las cartas, sin límite de ejército, poder en combate y victoria inmediata. En 8 idiomas.",
+    "pt": "Um painel de trapaças dentro do jogo que abre com F8, com a moldura de madeira e o pergaminho do próprio jogo: ouro, madeira e recrutas, gastos grátis, moral, melhorias do acampamento com um clique, todas as cartas, sem limite de exército, poder em batalha e vitória imediata. Em 8 idiomas.",
+    "it": "Un pannello trucchi nel gioco che si apre con F8, con la cornice di legno e la pergamena del gioco stesso: oro, legname e reclute, spese gratuite, morale, potenziamenti dell'accampamento con un clic, tutte le carte, nessun limite all'esercito, potenza in battaglia e vittoria immediata. In 8 lingue.",
+    "ru": "Чит-панель прямо в игре: открывается по F8 и выглядит как сама игра — деревянная рамка и пергамент. Золото, древесина и рекруты, бесплатные траты, мораль, улучшения лагеря в один клик, все карты, без лимита армии, сила в бою и мгновенная победа. На 8 языках."
+   }
   }
  ],
  "programlar": [

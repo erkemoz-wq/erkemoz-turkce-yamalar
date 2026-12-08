@@ -30,6 +30,7 @@
 | <img src="gorseller/foundation-hile.png" width="40"> | **Foundation Hile Paneli** (Steam, mod, 8 dil; Belgeler'e kurulur) | v1.2 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/foundation-hile-v1.2) |
 | <img src="gorseller/palworld-hile.png" width="40"> | **Palworld Hile Paneli** (Steam, mod, 8 dil) | v1.1 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/palworld-hile-v1.1) |
 | <img src="gorseller/windrose-hile.png" width="40"> | **Windrose Hile Paneli** (Steam, mod, 8 dil) | v1.1 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/windrose-hile-v1.1) |
+| <img src="gorseller/thronebreaker-hile.png" width="40"> | **Thronebreaker: The Witcher Tales Hile Paneli** (Steam, mod, 8 dil) | v1.0 | [Kurulum](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/thronebreaker-hile-v1.0) |
 | <img src="gorseller/enshrouded-editor.png" width="40"> | **Enshrouded Save Editor Türkçe** (kayıt düzenleyici; orijinali Nicolas Ferreira, MIT lisansı) | v1.1.0 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/enshrouded-save-editor-v1.1.0) |
 
 ## Kurulum
@@ -51,6 +52,7 @@ Windows **"Bilgisayarınız korundu"** (SmartScreen) derse **Ek bilgi → Yine d
 - **The Infected Hile Paneli:** Kurulum mod yükleyicisi UE4SS'i de getirir. Oyunu her zamanki gibi başlat, bir kayıt yükle ve **F7**'ye bas (F8 oyunun kendi tuşu). Panel ve kurulum 8 dilde; eşya adları oyunun dilinde görünür.
 - **Palworld Hile Paneli:** Kurulum Palworld'e uygun UE4SS'i de getirir. Oyunu her zamanki gibi başlat, bir dünyaya gir ve **F8**'e bas. Panel ve kurulum 8 dilde; yalnız tek oyunculu oyunda ya da kendi dünyanda kullan. Steam Atölyesi'ndeki UE4SS ile birlikte kullanma; kaldırmadan önce "Üs alanı genişliği"ni kapat.
 - **Windrose Hile Paneli:** Kurulum Windrose'a uygun UE4SS'i de getirir. Paneli aç, oyuna gir ve **Insert**'e bas. "Her şey 1 odun" anahtarı panelin açılış ekranındadır; oyunu başlatmadan önce açıp kapatırsın, diğer hileler ona bağlı değil. Panel ve kurulum 8 dilde; yalnız tek oyunculu oyunda kullan.
+- **Thronebreaker Hile Paneli:** Kurulum mod yükleyicisi BepInEx'i de getirir. Oyunu her zamanki gibi başlat, bir kayıt yükle ve **F8**'e bas. Panel oyunun kendi görselleriyle açılır, kurulum ve panel 8 dilde; Türkçe yamayla birlikte de, tek başına da çalışır.
 - **Enshrouded Save Editor:** Kayıtları oyun kapalıyken düzenle; program kaydetmeden önce yedek alır. Arayüz ve yetenek ağacı Türkçe, eşya adları şimdilik İngilizce. Orijinal program [Nicolas Ferreira](https://github.com/nicolasferreiraxn/Enshrouded-Save-Editor)'nındır (MIT lisansı).
 - **Mist Survival:** Ekranın 16:10 ise oyunda 16:9 bir çözünürlük (ör. 1920×1080) seç; arayüz tam sığar.
 - **Permafrost:** v0.2, 7 Kasım 2026 oyun güncellemesine uyumludur. Oyunun dil ayarını **English** bırak; metinler Türkçe görünür. v0.1'i kurulum dosyasıyla kurduysan önce Denetim Masası'ndan kaldır. Oyun Erken Erişim'de; güncellemelerle gelen yeni metinler yama güncellenene kadar İngilizce görünebilir.
