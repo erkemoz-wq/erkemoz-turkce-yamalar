@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "guncellendi": "2026-12-08",
+ "guncellendi": "2026-12-11",
  "oyunlar": [
   {
    "id": "anno-117-pax-romana",
@@ -2156,9 +2156,9 @@
    "id": "teddys-haven-tr",
    "oyun": "teddys-haven",
    "tur": "yama",
-   "surum": "1.0.3",
-   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/teddyshaven-v1.0.3/TeddysHaven_TurkceYama_v1.0.3_erkemoz.zip",
-   "sha256": "1df10664d25f6d5de0f4012c4df3709e1ff4bbfb232bdaa630f15d651fb8794b",
+   "surum": "1.0.4",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/teddyshaven-v1.0.4/TeddysHaven_TurkceYama_v1.0.4_erkemoz.zip",
+   "sha256": "d284f6fd626cf21f350b199b9e0f7a07f4b8f4e9c6ced8d8015d1593cf6b42f0",
    "boyut": 670094,
    "kok": "TeddysHaven_TurkceYama_erkemoz",
    "hedef": "TeddysHaven/Content/Paks",
