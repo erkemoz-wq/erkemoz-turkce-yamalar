@@ -21,6 +21,7 @@
 | <img src="gorseller/permafrost.png" width="40"> | **Permafrost** (Steam, Erken Erişim) | v0.5 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/permafrost-v0.5) |
 | <img src="gorseller/teddyshaven.png" width="40"> | **Teddy's Haven** (Steam, Erken Erişim) | v1.0.4 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/teddyshaven-v1.0.4) |
 | <img src="gorseller/backpackbattles.png" width="40"> | **Backpack Battles** (Steam) | v1.1 | [Kurulum](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/backpackbattles-v1.1) |
+| <img src="gorseller/monstertrain.png" width="40"> | **Monster Train** (Steam) | v1.0 | [Kurulum](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/monstertrain-v1.0) |
 | <img src="gorseller/thronebreaker.png" width="40"> | **Thronebreaker: The Witcher Tales** (Steam) | v1.1 | [Kurulum](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/thronebreaker-v1.1) |
 | <img src="gorseller/impossiblecreatures.png" width="40"> | **Impossible Creatures** (Steam) | v1.1 | [Kurulum](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/impossiblecreatures-v1.1) |
 | <img src="gorseller/farthestfrontier.png" width="40"> | **Farthest Frontier** (Steam) | v1.2 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/farthestfrontier-v1.2) |
