@@ -500,7 +500,8 @@
     "mods/ErkemozHile/scripts/veriler.lua": "cf3d4b165c05d1a3cdb87ef4ce5caf39dd3f3d4e171ab17b7dabd708c5d9bd7e"
    },
    "uyumlu": [
-    "26490738"
+    "26490738",
+    "27457333"
    ],
    "kirilgan": true,
    "sayfa": "https://erkemoz.app/turkce-yamalar/foundation-hile-paneli/",
@@ -513,7 +514,8 @@
     "pt": "O painel é instalado em Documentos\\Polymorph Games\\Foundation, não na pasta do jogo. Ative “Erkemoz Hile Paneli” na lista de mods ao começar um jogo novo ou carregar um save e pressione F11 depois de fundar sua vila. O painel está em 8 idiomas e segue o idioma do jogo. O painel abre por cima do jogo; é um pequeno programa que inicia e fecha junto com o jogo e nunca se conecta à internet.",
     "it": "Il pannello si installa in Documenti\\Polymorph Games\\Foundation, non nella cartella del gioco. Attiva “Erkemoz Hile Paneli” nell'elenco delle mod quando inizi una nuova partita o carichi un salvataggio, poi premi F11 dopo aver fondato il villaggio. Il pannello è in 8 lingue e segue la lingua del gioco. Il pannello si apre sopra il gioco; è un piccolo programma che si avvia e si chiude con il gioco e non si collega mai a Internet.",
     "ru": "Панель ставится не в папку игры, а в Документы\\Polymorph Games\\Foundation. Включите «Erkemoz Hile Paneli» в списке модов при начале новой игры или загрузке сохранения и нажмите F11, когда деревня будет основана. Панель на 8 языках и подстраивается под язык игры. Панель открывается поверх игры; это небольшая программа, которая запускается и закрывается вместе с игрой и не выходит в интернет."
-   }
+   },
+   "durum": "aktif"
   },
   {
    "id": "palworld-hile",
