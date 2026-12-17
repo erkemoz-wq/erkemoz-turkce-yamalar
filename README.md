@@ -33,7 +33,7 @@
 | <img src="gorseller/palworld-hile.png" width="40"> | **Palworld Hile Paneli** (Steam, mod, 8 dil) | v1.1 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/palworld-hile-v1.1) |
 | <img src="gorseller/windrose-hile.png" width="40"> | **Windrose Hile Paneli** (Steam, mod, 8 dil) | v1.1 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/windrose-hile-v1.1) |
 | <img src="gorseller/thronebreaker-hile.png" width="40"> | **Thronebreaker: The Witcher Tales Hile Paneli** (Steam, mod, 8 dil) | v1.0 | [Kurulum](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/thronebreaker-hile-v1.0) |
-| <img src="gorseller/enshrouded-editor.png" width="40"> | **Enshrouded Save Editor Türkçe** (kayıt düzenleyici; orijinali Nicolas Ferreira, MIT lisansı) | v1.1.0 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/enshrouded-save-editor-v1.1.0) |
+| <img src="gorseller/enshrouded-editor.png" width="40"> | **Enshrouded Save Editor Türkçe** (kayıt düzenleyici; orijinali Nicolas Ferreira, MIT lisansı) | v1.1.1 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/enshrouded-save-editor-v1.1.1) |
 
 ## Kurulum
 
