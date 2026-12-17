@@ -2148,7 +2148,8 @@
     "Pal/Binaries/Win64/ue4ss/Mods/ErkemozPalHile/veri/tuslar.tsv.tmp"
    ],
    "uyumlu": [
-    "25246127"
+    "25246127",
+    "27199634"
    ],
    "kirilgan": true,
    "sayfa": "https://erkemoz.app/turkce-yamalar/palworld-hile-paneli/",
@@ -2161,7 +2162,8 @@
     "pt": "Instala o motor dentro do jogo (um mod Lua do UE4SS), o painel de trapaças e uma tabela do Cheat Engine, além do UE4SS para Palworld. Clique em \"Abrir\" para iniciar o painel, entre em um mundo e pressione F8. Use só no modo solo ou no seu próprio mundo. Desligue \"Raio do acampamento base\" no jogo antes de desinstalar: depois as bases voltam ao tamanho normal. Não use junto com o UE4SS da Oficina Steam.",
     "it": "Installa il motore nel gioco (una mod Lua per UE4SS), il pannello trucchi e una tabella di Cheat Engine, più UE4SS per Palworld. Clicca \"Apri\" per avviare il pannello, entra in un mondo e premi F8. Usalo solo in giocatore singolo o nel tuo mondo. Disattiva \"Raggio del campo base\" nel gioco prima di disinstallare: dopo, le basi tornano alla dimensione normale. Non usarlo insieme all'UE4SS del Workshop di Steam.",
     "ru": "Устанавливает движок внутри игры (Lua-мод для UE4SS), чит-панель и таблицу Cheat Engine, а также UE4SS в сборке для Palworld. Нажмите «Открыть», чтобы запустить панель, войдите в мир и нажмите F8. Только для одиночной игры или своего мира. Перед удалением выключите в игре «Радиус базы»: после этого базы вернутся к обычному размеру. Не используйте вместе с UE4SS из Мастерской Steam."
-   }
+   },
+   "durum": "aktif"
   },
   {
    "id": "teddys-haven-tr",
