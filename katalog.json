@@ -312,23 +312,22 @@
    "id": "enshrouded-editor",
    "oyun": "enshrouded",
    "tur": "editor",
-   "surum": "1.1.0",
-   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/enshrouded-save-editor-v1.1.0/EnshroudedSaveEditor_Turkce_v1.1.0_erkemoz.zip",
-   "sha256": "d77cf5850e3ec6bbf4b6a16968e3d0169036d786cd9ddcf1055778d729ef67c0",
-   "boyut": 19617452,
+   "surum": "1.1.1",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/enshrouded-save-editor-v1.1.1/EnshroudedSaveEditor_Turkce_v1.1.1_erkemoz.zip",
+   "sha256": "c4b762bf61e21fb50ac1ec18836627afca32897d08b838b79f63f92073c2cd1f",
+   "boyut": 19618308,
    "kok": "EnshroudedSaveEditor_Turkce_erkemoz",
    "hedef": "erkemoz_SaveEditor",
    "atla": [],
    "dosyalar": {
-    "erkemoz_SaveEditor/Enshrouded Save Editor TR.exe": "1a979e2181e7c66e63ce15d9c7c3b42f6c0a8063dccf868c9cc4a579e2092582",
+    "erkemoz_SaveEditor/Enshrouded Save Editor TR.exe": "c12fc813cd40b16a9d0a53ac58fbd306a0419c6b9d8752d4994dbb4a23fe1fe5",
     "erkemoz_SaveEditor/LISANS.txt": "e8ebe7a3825be88297c6652235cc7cbf798235b0df90f11572c5d931011ad7a7",
-    "erkemoz_SaveEditor/OKU.txt": "72907becc433ef36f9487637234d2ec0cc53ef9d66a86e60a4324c6ebffb4d33",
+    "erkemoz_SaveEditor/OKU.txt": "ebf8781f495126bac425ff52c3d62a7b0ce05b509635520098a68a8b72d03e2b",
     "erkemoz_SaveEditor/WebView2Loader.dll": "86545b66cdb0603bc26b626fb9ad610cb6e71f28d468f5ea66df23b03dda96d5"
    },
    "calistir": "erkemoz_SaveEditor/Enshrouded Save Editor TR.exe",
    "uyumlu": [
-    "26430625",
-    "27093864"
+    "27410447"
    ],
    "kirilgan": false,
    "durum": "aktif",
