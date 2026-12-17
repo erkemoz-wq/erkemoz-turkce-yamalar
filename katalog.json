@@ -100,6 +100,12 @@
    "ad": "Geo-Political Simulator 2027",
    "steam": 5218850,
    "isaret": "dat_12/xrn.gt"
+  },
+  {
+   "id": "craftopia",
+   "ad": "Craftopia",
+   "steam": 1307550,
+   "isaret": "Craftopia.exe"
   }
  ],
  "paketler": [
@@ -2442,6 +2448,36 @@
     "pt": "Execute o instalador; o jogo abre em turco, sem mexer no idioma. O instalador verifica sozinho a versão do jogo.",
     "it": "Avvia l'installer; il gioco si apre in turco, senza toccare la lingua. L'installer controlla da solo la versione del gioco.",
     "ru": "Запустите установщик — игра откроется на турецком, язык менять не нужно. Установщик сам проверяет версию игры."
+   }
+  },
+  {
+   "id": "craftopia-tr",
+   "oyun": "craftopia",
+   "tur": "yama",
+   "surum": "1.0",
+   "yontem": "exe",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/craftopia-v1.0/Craftopia_TurkceYama_v1.0_erkemoz.exe",
+   "sha256": "2ecfec8e8325e9b7586b57502faa090f4f5afc0cb63c0df3a08df22941a882ac",
+   "boyut": 15488810,
+   "isaret": [
+    "Craftopia_TR_Kaldir.exe"
+   ],
+   "kaldirici": "Craftopia_TR_Kaldir.exe",
+   "uyumlu": [
+    "24921508"
+   ],
+   "kirilgan": false,
+   "durum": "aktif",
+   "sayfa": "https://erkemoz.app/turkce-yamalar/craftopia/",
+   "not": {
+    "tr": "Kurulumu çalıştır; oyun Türkçe açılır. Oyunun dil ayarı “English” kalmalı. Kurulum, oyun sürümünü kendisi denetler.",
+    "en": "Run the installer; the game opens in Turkish. Keep the game's language setting on “English”. The installer checks the game version on its own.",
+    "de": "Starte den Installer; das Spiel startet auf Türkisch. Die Spracheinstellung des Spiels bleibt auf „English“. Der Installer prüft die Spielversion selbst.",
+    "fr": "Lancez l'installateur ; le jeu s'ouvre en turc. Laissez la langue du jeu sur « English ». L'installateur vérifie lui-même la version du jeu.",
+    "es": "Ejecuta el instalador; el juego se abre en turco. Deja el idioma del juego en «English». El instalador comprueba por sí solo la versión del juego.",
+    "pt": "Execute o instalador; o jogo abre em turco. Deixe o idioma do jogo em “English”. O instalador verifica sozinho a versão do jogo.",
+    "it": "Avvia l'installer; il gioco si apre in turco. Lascia la lingua del gioco su “English”. L'installer controlla da solo la versione del gioco.",
+    "ru": "Запустите установщик — игра откроется на турецком. Язык в настройках игры должен оставаться «English». Установщик сам проверяет версию игры."
    }
   }
  ],
