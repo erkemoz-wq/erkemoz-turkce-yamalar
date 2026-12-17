@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "guncellendi": "2026-12-12",
+ "guncellendi": "2026-12-17",
  "oyunlar": [
   {
    "id": "anno-117-pax-romana",
@@ -94,6 +94,12 @@
    "ad": "Monster Train",
    "steam": 1102190,
    "isaret": "MonsterTrain.exe"
+  },
+  {
+   "id": "geo-political-simulator-2027",
+   "ad": "Geo-Political Simulator 2027",
+   "steam": 5218850,
+   "isaret": "dat_12/xrn.gt"
   }
  ],
  "paketler": [
@@ -2401,6 +2407,36 @@
     "pt": "Execute o instalador; o jogo abre em turco. Em Configurações > Idioma, “Türkçe” aparece primeiro. O instalador verifica sozinho a versão do jogo.",
     "it": "Avvia l'installer; il gioco si apre in turco. In Impostazioni > Lingua, “Türkçe” compare per prima. L'installer controlla da solo la versione del gioco.",
     "ru": "Запустите установщик — игра откроется на турецком. В разделе «Настройки > Язык» «Türkçe» стоит первым. Установщик сам проверяет версию игры."
+   }
+  },
+  {
+   "id": "gps2027-tr",
+   "oyun": "geo-political-simulator-2027",
+   "tur": "yama",
+   "surum": "1.0",
+   "yontem": "exe",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/gps2027-v1.0/GeoPoliticalSimulator2027_TurkceYama_v1.0_erkemoz.exe",
+   "sha256": "8e716ef71b74d54a2377ac316d9bd0612dc89f70e606211e00ba48e2c1ba4669",
+   "boyut": 35712537,
+   "isaret": [
+    "GPS2027_TR_Kaldir.exe"
+   ],
+   "kaldirici": "GPS2027_TR_Kaldir.exe",
+   "uyumlu": [
+    "27145550"
+   ],
+   "kirilgan": false,
+   "durum": "aktif",
+   "sayfa": "https://erkemoz.app/turkce-yamalar/geo-political-simulator-2027/",
+   "not": {
+    "tr": "Kurulumu çalıştır; oyun Türkçe açılır, dil ayarına dokunmana gerek yok. Kurulum, oyun sürümünü kendisi denetler.",
+    "en": "Run the installer; the game opens in Turkish, no language setting needed. The installer checks the game version on its own.",
+    "de": "Starte den Installer; das Spiel startet auf Türkisch, ohne Spracheinstellung. Der Installer prüft die Spielversion selbst.",
+    "fr": "Lancez l'installateur ; le jeu s'ouvre en turc, sans réglage de langue. L'installateur vérifie lui-même la version du jeu.",
+    "es": "Ejecuta el instalador; el juego se abre en turco, sin tocar el idioma. El instalador comprueba por sí solo la versión del juego.",
+    "pt": "Execute o instalador; o jogo abre em turco, sem mexer no idioma. O instalador verifica sozinho a versão do jogo.",
+    "it": "Avvia l'installer; il gioco si apre in turco, senza toccare la lingua. L'installer controlla da solo la versione del gioco.",
+    "ru": "Запустите установщик — игра откроется на турецком, язык менять не нужно. Установщик сам проверяет версию игры."
    }
   }
  ],
