@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "guncellendi": "2026-12-17",
+ "guncellendi": "2026-12-23",
  "oyunlar": [
   {
    "id": "anno-117-pax-romana",
@@ -2424,17 +2424,17 @@
    "id": "gps2027-tr",
    "oyun": "geo-political-simulator-2027",
    "tur": "yama",
-   "surum": "1.0",
+   "surum": "1.1",
    "yontem": "exe",
-   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/gps2027-v1.0/GeoPoliticalSimulator2027_TurkceYama_v1.0_erkemoz.exe",
-   "sha256": "8e716ef71b74d54a2377ac316d9bd0612dc89f70e606211e00ba48e2c1ba4669",
-   "boyut": 35712537,
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/gps2027-v1.1/GeoPoliticalSimulator2027_TurkceYama_v1.1_erkemoz.exe",
+   "sha256": "e8663a6c6f64e08a84d96db89bf44534477d70670bdadd06d21f3cb9e1a9907b",
+   "boyut": 36221530,
    "isaret": [
     "GPS2027_TR_Kaldir.exe"
    ],
    "kaldirici": "GPS2027_TR_Kaldir.exe",
    "uyumlu": [
-    "27145550"
+    "27502812"
    ],
    "kirilgan": false,
    "durum": "aktif",
