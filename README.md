@@ -16,7 +16,7 @@
 
 | | Oyun | Sürüm | İndir |
 |---|---|---|---|
-| <img src="gorseller/anno117.png" width="40"> | **Anno 117: Pax Romana** (Ubisoft Connect, Steam) | v1.1 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/anno117-v1.1) |
+| <img src="gorseller/anno117.png" width="40"> | **Anno 117: Pax Romana** (Ubisoft Connect, Steam) | v1.2 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/anno117-v1.2) |
 | <img src="gorseller/mistsurvival.png" width="40"> | **Mist Survival** (Steam) | v1.0 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/mistsurvival-v1.0) |
 | <img src="gorseller/permafrost.png" width="40"> | **Permafrost** (Steam, Erken Erişim) | v0.6 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/permafrost-v0.6) |
 | <img src="gorseller/teddyshaven.png" width="40"> | **Teddy's Haven** (Steam, Erken Erişim) | v1.0.5 | [Kurulum ve exe'siz paket](https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/tag/teddyshaven-v1.0.5) |
