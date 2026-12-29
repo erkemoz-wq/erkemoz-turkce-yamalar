@@ -1,6 +1,6 @@
 {
  "bicim": 1,
- "guncellendi": "2026-12-27",
+ "guncellendi": "2026-12-29",
  "oyunlar": [
   {
    "id": "anno-117-pax-romana",
@@ -113,18 +113,18 @@
    "id": "anno117-tr",
    "oyun": "anno-117-pax-romana",
    "tur": "yama",
-   "surum": "1.1",
-   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/anno117-v1.1/Anno117_TurkceYama_v1.1_erkemoz.zip",
-   "sha256": "0478a8588ffbf995f3979e74ee74235b4fdd417e7b905aad4b785fca0b07e92e",
+   "surum": "1.2",
+   "indir": "https://github.com/erkemoz-wq/erkemoz-turkce-yamalar/releases/download/anno117-v1.2/Anno117_TurkceYama_v1.2_erkemoz.zip",
+   "sha256": "8e952654a164cab7f3769a976351d20677b74408362c0527324642682ec5a009",
    "boyut": 1914217,
-   "kok": "Anno117_TurkceYama_v1.1_erkemoz",
+   "kok": "Anno117_TurkceYama_v1.2_erkemoz",
    "hedef": "mods",
    "atla": [
     "KURULUM.txt"
    ],
    "dosyalar": {
     "mods/TurkceYama-erkemoz/data/base/config/gui/texts_english.xml": "cb2f49c468884487f038d2d25c6b62a0131841ada59c2c373bf414b3e7af3f08",
-    "mods/TurkceYama-erkemoz/modinfo.jsonc": "17085019dda52e74c071b2105741f4245446df0af38ca52aec27b4545870ce3b"
+    "mods/TurkceYama-erkemoz/modinfo.jsonc": "60a91790a88a7aeaf3526e0f39196b7f57347cb7d1877f854bd4dfe38a0c9eca"
    },
    "uyumlu": [
     "24988830"
